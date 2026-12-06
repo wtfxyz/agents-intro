@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgentIntro — AI Agents from Zero</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <div class="brand"><span>🤖</span><span class="brand-text">AgentIntro</span></div>
+    <div class="topbar-stats">
+      <div class="stat" title="XP"><span>⚡</span><span id="xpValue">0</span></div>
+      <div class="stat" title="Streak"><span>🔥</span><span id="streakValue">0</span></div>
+    </div>
+    <div class="topbar-controls">
+      <select id="langSelect" class="control-select" aria-label="Language">
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+        <option value="kr">KR</option>
+      </select>
+      <button class="icon-btn" id="themeBtn" aria-label="Theme">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="level-card">
+        <div class="level-badge" id="levelBadge">1</div>
+        <div class="level-info">
+          <div class="level-title" id="levelTitle">Level 1</div>
+          <div class="progress-track"><div class="progress-fill" id="levelProgressFill"></div></div>
+          <div class="level-xp" id="levelXp">0 / 100 XP</div>
+        </div>
+      </div>
+      <div class="daily-card" id="dailyCard"></div>
+      <div class="badges-section">
+        <div class="section-title" id="badgesTitle">Achievements</div>
+        <div class="badges-grid" id="badgesGrid"></div>
+      </div>
+      <nav class="lessons-nav" id="lessonsNav"></nav>
+      <button class="reset-link" id="resetBtn"></button>
+    </aside>
+
+    <main class="content" id="content"></main>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
